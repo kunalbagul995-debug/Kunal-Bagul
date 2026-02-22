@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kunal Bagul</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/x-icon" href="profile.ico">
+    <meta name="theme-color" content="#141E30">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="center">
+    <div class="card login-card">
+
+        <img src="profile.jpg" class="profile-img">
+
+        <h1>Kunal Bagul</h1>
+        <p class="subtitle">Follow Required to Login</p>
+        <p class="subtitle"> Password is admin123</p>
+
+        <!-- Follow Button -->
+        <a href="https://instagram.com/ui.kunal_09"
+           target="_blank"
+           class="insta-btn"
+           onclick="enableLogin()">
+           📷 Follow @ui.kunal_09 🧿
+        </a>
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button id="loginBtn" onclick="login()" disabled>
+            Login
+        </button>
+
+        <p id="loginMsg"></p>
+
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" style="display:none;">
+
+    <div class="top-bar">
+        <h2>Attendance Dashboard</h2>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="controls card">
+        <select id="subject">
+            <option>Java</option>
+            <option>Python</option>
+            <option>DNC</option>
+            <option>UI Designing</option>
+        </select>
+
+        <input type="text" id="search" placeholder="Search student..." onkeyup="searchStudent()">
+
+        <button onclick="markAllPresent()">Mark All</button>
+        <button onclick="clearAll()">Clear</button>
+    </div>
+
+    <div id="studentList" class="student-container card"></div>
+
+    <div class="bottom-bar card">
+        <button class="save-btn" onclick="saveAttendance()">Save Attendance</button>
+        <button class="download-btn" onclick="downloadReport()">Download Report</button>
+    </div>
+
+    <h3 id="summary"></h3>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
